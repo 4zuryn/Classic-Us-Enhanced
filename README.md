@@ -1,5 +1,6 @@
 # Classic Us Enhanced
 Classic Us is a project that aims to refine the classic, old feeling of Among Us from 2020-2021, and it is based on an older look of the game with extra fun features.
+
 Classic Us Enhanced is a standalone version built from the main source of the main game itself, providing more features that the original game doesn't have to give you better experiences and performance in the game!
 
 # Supported Platforms
