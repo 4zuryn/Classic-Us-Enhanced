@@ -75,3 +75,9 @@ Go to the Release Page and install the __.apk__, and then tap on it or use any a
 >   ```
 
 </details>
+
+# ⚠️ Disclaimer‼️
+Classic Us is in any shape of form not officially affiliated or connected with the main Among Us and therefore it is just a fan-game for the people that loves this type of fan-projects. This is made for the love of OG Among Us & and for fun.
+Classic Us Enhanced is not made by the owner or developer(s) of the main game. This standalone version is not affilicated or connected to Classic Us , so don't contact them about bugs or issues in this version , instead open an issue in GitHub , i'll check it ASAP
+The whole credits for the main game and this version go to Dlovan and the AUAD Team. Thank you so much for making Classic Us Enhanced possible!
+
