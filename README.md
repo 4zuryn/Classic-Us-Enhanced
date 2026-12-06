@@ -56,6 +56,34 @@ Go to the Release Page and install the __.apk__, and then tap on it or use any a
 </details>
 
 <details>
+<summary><h3>For iOS</h3></summary>
+
+First, download the latest `.ipa` file from the [Releases](../../releases) page, then choose one of the two methods below:
+
+#### Method 1: TrollStore (Not Recommended)
+> [!WARNING]
+> TrollStore is no longer supported on newer iOS versions (only supported on iOS 14.0 – 17.0).
+
+1. Follow the official [TrollStore installation guide](https://ios.cfw.guide/installing-trollstore/) (with or without Jailbreak, depending on your iOS version and device).
+2. Download the Classic Us `.ipa` on your iPhone/iPad.
+3. Open the **Files** app, tap the `.ipa` file → **Share** → **TrollStore** → **Install**.
+4. Launch Classic Us from your Home Screen).
+
+#### Method 2: Sideloading with Sideloadly (Most Stable)
+1. Download and install [Sideloadly](https://sideloadly.io/) on your Windows PC or Mac.
+   *(On Windows, make sure you have the desktop versions of **iTunes** installed — not the Microsoft Store versions.)*
+2. Connect your iPhone/iPad to your computer via USB and tap **Trust This Computer**.
+3. Open **Sideloadly**, drag and drop the Classic Us `.ipa` into the IPA box, enter your Apple ID, and click **Start**.
+4. Once installed, on your iPhone/iPad go to **Settings → General → VPN & Device Management**, tap your Apple ID, and tap **Trust**.
+5. *(iOS 16+)* Enable **Developer Mode** under **Settings → Privacy & Security → Developer Mode** and restart your device if prompted.
+6. Open Classic Us and enjoy!
+
+> [!NOTE]
+> Free Apple IDs require re-signing every 7 days. You can enable automatic Wi-Fi refreshing in Sideloadly (or use AltStore / SideStore) so you don't have to plug in your cable every week.
+
+</details>
+
+<details>
 <summary><h3>For MacOS</h3></summary>
 
 1. Download `ClassicUs-macOS.zip` from the [Releases](../../releases) page.
