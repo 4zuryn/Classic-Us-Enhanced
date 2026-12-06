@@ -14,13 +14,17 @@ This version supports various versions!
 <details>
 <summary><h3>For Windows version</h3></summary>
 Go to the Release Page and install the latest __.zip__ , extract it in a standalone folder , not your Downloads. And then open Classic Us.exe to play like normal!
-  
+
+</details>
+
 <details>
 <summary><h3>For Android version</h3></summary>
 Go to the Release Page and install the __.apk__ , and then tap on it or use any apk installer to download , once it's done , you'll see an app called Classic Us , open it and enjoy!
 
 <details>
 <summary><h3>For Linux (x86_64)</h3></summary>
+
+</details>
 
 1. Download `ClassicUs-Linux.zip` (or `.tar.gz`) from the [Releases](../../releases) page.
 2. Extract the archive into a folder — **keep all files together** (do not move `ClassicUs.x86_64` out of the folder containing `ClassicUs_Data/`, `UnityPlayer.so`, and `GameAssembly.so`).
